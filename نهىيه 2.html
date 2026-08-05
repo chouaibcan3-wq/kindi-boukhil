@@ -1,0 +1,1643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Boukhil Kindi | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+..download-game{
+}
+}
+<style>
+
+/**********************
+RESET
+**********************/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#0d0d0d;
+color:white;
+font-family:Poppins,sans-serif;
+overflow-x:hidden;
+
+}
+
+/**********************
+PRELOADER
+**********************/
+
+#loader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:#000;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:99999;
+
+transition:1s;
+
+}
+
+.loader-circle{
+
+width:90px;
+
+height:90px;
+
+border:7px solid #333;
+
+border-top:7px solid gold;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/**********************
+HEADER
+**********************/
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:85px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 8%;
+
+background:rgba(0,0,0,.45);
+
+backdrop-filter:blur(15px);
+
+z-index:1000;
+
+transition:.5s;
+
+}
+
+.logo{
+
+font-family:Cinzel;
+
+font-size:34px;
+
+color:white;
+
+}
+
+.logo span{
+
+color:gold;
+
+}
+
+nav{
+
+display:flex;
+
+gap:35px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+transition:.4s;
+
+font-weight:500;
+
+}
+
+nav a:hover{
+
+color:gold;
+
+}
+
+.cv{
+
+padding:12px 28px;
+
+background:gold;
+
+color:#111;
+
+border-radius:40px;
+
+font-weight:bold;
+
+text-decoration:none;
+
+transition:.4s;
+
+}
+
+.cv:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 0 20px gold;
+
+}
+
+/**********************
+HERO
+**********************/
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:120px 8%;
+
+}
+
+.left{
+
+width:55%;
+
+animation:leftIn 1.5s;
+
+}
+
+.left h4{
+
+color:gold;
+
+font-size:20px;
+
+margin-bottom:20px;
+
+}
+
+.left h1{
+
+font-size:78px;
+
+font-family:Cinzel;
+
+margin-bottom:15px;
+
+}
+
+.left h2{
+
+color:gold;
+
+font-size:30px;
+
+margin-bottom:25px;
+
+}
+
+.left p{
+
+line-height:1.8;
+
+color:#bbb;
+
+margin-bottom:30px;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:20px;
+
+margin-top:25px;
+
+}
+
+.btn1{
+
+background:gold;
+
+padding:15px 35px;
+
+border-radius:40px;
+
+text-decoration:none;
+
+color:#111;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+.btn2{
+
+border:2px solid gold;
+
+padding:15px 35px;
+
+border-radius:40px;
+
+text-decoration:none;
+
+color:gold;
+
+transition:.4s;
+
+}
+
+.btn1:hover{
+
+transform:translateY(-5px);
+
+}
+
+.btn2:hover{
+
+background:gold;
+
+color:#111;
+
+}
+
+/**********************
+SOCIAL
+**********************/
+
+.social{
+
+display:flex;
+
+gap:20px;
+
+margin-top:40px;
+
+}
+
+.social a{
+
+width:55px;
+
+height:55px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:50%;
+
+border:2px solid gold;
+
+color:white;
+
+text-decoration:none;
+
+font-size:22px;
+
+transition:.4s;
+
+}
+
+.social a:hover{
+
+background:gold;
+
+color:black;
+
+transform:rotate(360deg);
+
+}
+
+/**********************
+IMAGE
+**********************/
+
+.right{
+
+width:40%;
+
+display:flex;
+
+justify-content:center;
+
+animation:rightIn 1.5s;
+
+}
+
+.right img{
+
+width:420px;
+
+border-radius:50%;
+
+border:8px solid gold;
+
+box-shadow:0 0 30px gold;
+
+animation:float 4s infinite;
+
+}
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+/**********************
+Animations
+**********************/
+
+@keyframes leftIn{
+
+from{
+
+opacity:0;
+
+transform:translateX(-100px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+@keyframes rightIn{
+
+from{
+
+opacity:0;
+
+transform:translateX(100px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}/************************
+SECTIONS
+************************/
+
+section{
+
+padding:110px 8%;
+
+}
+
+.title{
+
+text-align:center;
+
+font-size:42px;
+
+font-family:Cinzel;
+
+color:gold;
+
+margin-bottom:60px;
+
+position:relative;
+
+}
+
+.title::after{
+
+content:"";
+
+width:90px;
+
+height:4px;
+
+background:gold;
+
+display:block;
+
+margin:15px auto;
+
+border-radius:10px;
+
+}
+
+/************************
+ABOUT
+************************/
+
+.about{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:50px;
+
+align-items:center;
+
+}
+
+.about img{
+
+width:100%;
+
+border-radius:20px;
+
+border:3px solid gold;
+
+box-shadow:0 0 25px rgba(255,215,0,.4);
+
+}
+
+.about-text h3{
+
+font-size:32px;
+
+margin-bottom:20px;
+
+color:white;
+
+}
+
+.about-text p{
+
+color:#c7c7c7;
+
+line-height:1.9;
+
+font-size:17px;
+
+}
+
+/************************
+SKILLS
+************************/
+
+.skill{
+
+margin-bottom:25px;
+
+}
+
+.skill-name{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:10px;
+
+font-weight:600;
+
+}
+
+.bar{
+
+height:14px;
+
+background:#222;
+
+border-radius:30px;
+
+overflow:hidden;
+
+}
+
+.progress{
+
+height:100%;
+
+width:0;
+
+background:linear-gradient(90deg,#FFD700,#FFF5B1);
+
+border-radius:30px;
+
+transition:2s;
+
+}
+
+/************************
+PROJECTS
+************************/
+
+.projects{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:35px;
+
+}
+
+.card{
+
+background:#151515;
+
+border-radius:20px;
+
+overflow:hidden;
+
+transition:.4s;
+
+border:1px solid rgba(255,215,0,.2);
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 0 35px rgba(255,215,0,.35);
+
+}
+
+.card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+}
+
+.card-content{
+
+padding:25px;
+
+}
+
+.card-content h3{
+
+margin-bottom:15px;
+
+color:gold;
+
+}
+
+.card-content p{
+
+color:#bbb;
+
+line-height:1.7;
+
+}
+
+/************************
+CONTACT
+************************/
+
+.contact{
+
+max-width:800px;
+
+margin:auto;
+
+}
+
+.contact input,
+
+.contact textarea{
+
+width:100%;
+
+padding:18px;
+
+margin-bottom:20px;
+
+background:#171717;
+
+border:none;
+
+border-radius:12px;
+
+color:white;
+
+font-size:16px;
+
+}
+
+.contact textarea{
+
+height:180px;
+
+resize:none;
+
+}
+
+.contact button{
+
+background:gold;
+
+color:#111;
+
+padding:16px 40px;
+
+border:none;
+
+border-radius:35px;
+
+font-size:17px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+.contact button:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 25px gold;
+
+}
+
+/************************
+FOOTER
+************************/
+
+footer{
+
+padding:40px;
+
+text-align:center;
+
+background:#111;
+
+color:#999;
+
+}
+
+/************************
+BACK TO TOP
+************************/
+
+#top{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+width:55px;
+
+height:55px;
+
+background:gold;
+
+color:black;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:22px;
+
+cursor:pointer;
+
+display:none;
+
+z-index:999;
+
+}
+
+/************************
+RESPONSIVE
+************************/
+
+@media(max-width:950px){
+
+header{
+
+padding:0 5%;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+.hero{
+
+flex-direction:column-reverse;
+
+text-align:center;
+
+}
+
+.left,
+
+.right{
+
+width:100%;
+
+}
+
+.left h1{
+
+font-size:48px;
+
+}
+
+.left h2{
+
+font-size:24px;
+
+}
+
+.buttons{
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+.social{
+
+justify-content:center;
+
+}
+
+.right img{
+
+width:280px;
+
+margin-bottom:40px;
+
+}
+
+.about{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+<body>
+
+ 
+</a>
+
+</div>  
+<!--======================
+ PRELOADER
+=======================-->
+
+<div id="loader">
+    <div class="loader-circle"></div>
+</div>
+
+<!--======================
+ HEADER
+=======================-->
+
+<header>
+
+<div class="logo">
+
+Boukhil<span>Kindi</span>
+
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+<a href="#" class="cv">
+
+Download CV
+
+</a>
+
+</header>
+
+<!--======================
+ HERO
+=======================-->
+
+<section class="hero" id="home">
+
+<div class="left">
+
+<h4>
+
+WELCOME TO MY PORTFOLIO
+
+</h4>
+
+<h1 id="typing">
+
+</h1>
+
+<h2>
+
+One of the Best Cadets on ECN
+
+</h2>
+
+<p>
+
+Passionate about leadership, military discipline,
+technology and continuous self-development.
+I always strive for excellence and achieving the
+highest levels of professionalism.
+
+</p>
+
+<div class="buttons">
+
+<a href="#projects" class="btn1">
+
+View Portfolio
+
+</a>
+
+<a href="#contact" class="btn2">
+
+Contact Me
+
+</a>
+
+</div>
+
+<div class="social">
+
+<a href="#">
+
+<i class="fab fa-facebook-f"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fab fa-instagram"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fab fa-linkedin-in"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fab fa-github"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fab fa-discord"></i>
+
+</a>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<img src="WhatsApp Image 2026-08-04 at 1.40.34 AM.jpeg" alt="Profile">
+
+</div>
+
+</section>
+
+<!--======================
+ ABOUT
+=======================-->
+
+<section id="about">
+
+<h2 class="title">
+
+About Me
+
+</h2>
+
+<div class="about">
+
+<img src="photo_6021524276638322260_y.jpg" alt="About Boukhil Kindi">
+
+
+<div class="about-text">
+
+<h3>
+
+Who Am I?
+
+</h3>
+
+<p>
+
+My name is
+<strong>Boukhil Kindi</strong>.
+
+I am one of the best cadets on ECN with a great passion
+for discipline, leadership and playing foot ball.
+
+My goal is continuous learning and developing my skills
+to become a professional leader and football player.
+
+</p>
+
+<p>
+
+I enjoy creating happy moments, learning new things, and sharing my knowledge with others. I am always seeking new challenges and opportunities to grow,
+and always working to improve myself every day.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</a>
+
+</div>
+<!--======================
+ SKILLS
+=======================-->
+
+<section id="skills">
+
+<h2 class="title">
+
+Skills
+
+</h2>
+
+<div class="skill">
+
+<div class="skill-name">
+
+<span>Leadership</span>
+
+<span>95%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="progress" data-width="95%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<div class="skill-name">
+
+<span>Military Discipline</span>
+
+<span>100%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="progress" data-width="93%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<div class="skill-name">
+
+<span>languges</span>
+
+<span>85%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="progress" data-width="85%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<div class="skill-name">
+
+<span>Team Work</span>
+
+<span>90%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="progress" data-width="90%"></div>
+
+</div>
+
+</div>
+
+</section>
+<!--======================
+ PROJECTS
+=======================-->
+<div class="download-game">
+
+    <h2>📱 EllVile</h2>
+
+    <p>Download the latest Android version.</p>
+
+    <button <a href="EllVile.apk" download class="download-btn">
+    📥 Download APK
+</a>
+    </button>
+
+</div>
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrtVjr_cJG5-kYwglqyK3KWq7imlexCvlzMFFguN7PMA&s=10"">
+
+<div class="card-content">
+
+<h3>foot ball</h3>
+
+<p>
+
+A professional foot ball player with a classic design,
+
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="C:\Users\chouaib\Downloads\photo_6021524276638322260_y.jpg">
+
+<div class="card-content">
+
+<h3>ecn life </h3>
+
+<p>
+
+a simple life of a cadet on ECN with a classic design,
+
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900">
+
+<div class="card-content">
+
+<h3>Programming</h3>
+
+<p>
+
+Creative programming projects with clean code and
+professional UI.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--======================
+ CONTACT
+=======================-->
+
+<section id="contact">
+
+<h2 class="title">
+
+Contact Me
+
+</h2>
+
+<div class="contact">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Write your message..."></textarea>
+
+<button>
+
+Send Message
+
+</button>
+
+</div>
+
+</section>
+
+<!--======================
+ FOOTER
+=======================-->
+
+<footer>
+
+<h2 style="font-family:Cinzel;color:gold;">
+
+Boukhil Kindi
+
+</h2>
+
+<br>
+
+<p>
+
+One of the Best Cadets on ECN
+
+</p>
+
+<br>
+
+<div class="social" style="justify-content:center;">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+</div>
+
+<br>
+
+<p>
+
+© 2026 Boukhil Kindi — All Rights Reserved.
+
+</p>
+
+</footer>
+
+<!--======================
+ BACK TO TOP
+=======================-->
+
+<div id="top">
+
+<i class="fas fa-arrow-up"></i>
+
+</div>
+
+<!--======================
+ JAVASCRIPT
+=======================-->
+
+<script>
+function downloadAPK() {
+
+    const link = document.createElement("a");
+
+    link.href = "games/EllVile.apk";
+
+    link.download = "EllVile.apk";
+
+    document.body.appendChild(link);
+
+    link.click();
+
+    document.body.removeChild(link);
+
+}
+/**********************
+PRELOADER
+**********************/
+
+window.onload=function(){
+
+setTimeout(()=>{
+
+document.getElementById("loader").style.opacity="0";
+
+setTimeout(()=>{
+
+document.getElementById("loader").style.display="none";
+
+},800);
+
+},1200);
+
+}
+
+/**********************
+Typing Effect
+**********************/
+
+const text="𝓑𝓸𝓾𝓴𝓱𝓲𝓵 𝓚𝓲𝓷𝓭𝓲";
+
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,120);
+
+}
+
+}
+
+typing();
+
+/**********************
+Navbar Effect
+**********************/
+
+window.addEventListener("scroll",()=>{
+
+const header=document.querySelector("header");
+
+if(window.scrollY>40){
+
+header.style.background="rgba(0,0,0,.92)";
+
+header.style.boxShadow="0 0 25px rgba(255,215,0,.25)";
+
+}else{
+
+header.style.background="rgba(0,0,0,.45)";
+
+header.style.boxShadow="none";
+
+}
+
+});
+/*************************
+SCROLL REVEAL
+*************************/
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+
+entry.target.style.transform="translateY(0)";
+
+}
+
+});
+
+},{threshold:0.2});
+
+document.querySelectorAll("section").forEach(sec=>{
+
+sec.style.opacity="0";
+
+sec.style.transform="translateY(80px)";
+
+sec.style.transition="1s";
+
+observer.observe(sec);
+
+});
+
+/*************************
+ANIMATE SKILLS
+*************************/
+
+const progress=document.querySelectorAll(".progress");
+
+const skillObserver=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.width=entry.target.dataset.width;
+
+}
+
+});
+
+},{threshold:.5});
+
+progress.forEach(bar=>{
+
+skillObserver.observe(bar);
+
+});
+
+/*************************
+BACK TO TOP
+*************************/
+
+const topBtn=document.getElementById("top");
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>400){
+
+topBtn.style.display="flex";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+});
+
+topBtn.onclick=()=>{
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+/*************************
+CURSOR GLOW
+*************************/
+
+const glow=document.createElement("div");
+
+glow.style.position="fixed";
+
+glow.style.width="18px";
+
+glow.style.height="18px";
+
+glow.style.borderRadius="50%";
+
+glow.style.background="gold";
+
+glow.style.pointerEvents="none";
+
+glow.style.boxShadow="0 0 25px gold";
+
+glow.style.zIndex="99999";
+
+document.body.appendChild(glow);
+
+document.addEventListener("mousemove",(e)=>{
+
+glow.style.left=e.clientX-9+"px";
+
+glow.style.top=e.clientY-9+"px";
+
+});
+
+/*************************
+FLOATING STARS
+*************************/
+
+for(let i=0;i<70;i++){
+
+let star=document.createElement("span");
+
+star.style.position="fixed";
+
+star.style.left=Math.random()*100+"vw";
+
+star.style.top=Math.random()*100+"vh";
+
+star.style.width="2px";
+
+star.style.height="2px";
+
+star.style.background="gold";
+
+star.style.borderRadius="50%";
+
+star.style.opacity=Math.random();
+
+star.style.pointerEvents="none";
+
+star.style.animation="twinkle "+(2+Math.random()*5)+"s infinite";
+
+document.body.appendChild(star);
+
+}
+
+const style=document.createElement("style");
+
+style.innerHTML=`
+
+@keyframes twinkle{
+
+0%{
+
+opacity:.2;
+
+transform:scale(1);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(2);
+
+}
+
+100%{
+
+opacity:.2;
+
+transform:scale(1);
+
+}
+
+}
+
+`;
+
+document.head.appendChild(style);
+
+/*************************
+SMOOTH IMAGE EFFECT
+*************************/
+
+const img=document.querySelector(".right img");
+
+setInterval(()=>{
+
+img.animate([
+
+{transform:"translateY(0px)"},
+
+{transform:"translateY(-12px)"},
+
+{transform:"translateY(0px)"}
+
+],{
+
+duration:3000,
+
+iterations:1
+
+});
+
+},3000);
+
+/*************************
+BUTTON EFFECT
+*************************/
+
+document.querySelectorAll(".btn1,.btn2,.cv").forEach(btn=>{
+
+btn.addEventListener("mouseenter",()=>{
+
+btn.style.transform="scale(1.05)";
+
+});
+
+btn.addEventListener("mouseleave",()=>{
+
+btn.style.transform="scale(1)";
+
+});
+
+});
+
+/*************************
+END
+*************************/
+
+</script>
+
+</body>
+
+</html>
